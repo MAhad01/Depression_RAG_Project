@@ -1,0 +1,32 @@
+# PyTorch with CUDA support
+torch
+torchvision
+torchaudio
+--extra-index-url https://download.pytorch.org/whl/cu118
+trl
+# Transformers and Quantization
+transformers>=4.35.0
+peft>=0.6.0
+bitsandbytes>=0.41.0
+accelerate>=0.24.0
+
+# RAG Dependencies
+langchain>=0.0.350
+faiss-cpu
+sentence-transformers
+chromadb
+
+# Data Processing
+datasets
+kaggle
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+PyPDF2
+requests
+beautifulsoup4
+
+streamlit
+plotly

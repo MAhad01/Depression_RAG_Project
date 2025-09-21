@@ -1,0 +1,57 @@
+# Create .gitignore file
+echo # Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+depression_rag_env/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+
+# Large Model Files (optional - uncomment if you want to exclude)
+# data/depression_model/*.bin
+# data/rag_system/faiss.index
+# data/processed_data/*.csv
+
+# Temporary files
+*.tmp
+*.bak > .gitignore

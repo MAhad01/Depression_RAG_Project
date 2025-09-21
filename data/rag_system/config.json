@@ -1,0 +1,5 @@
+{
+  "embedding_model": "unknown",
+  "embedding_dim": 384,
+  "num_documents": 773
+}
